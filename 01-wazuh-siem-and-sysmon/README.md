@@ -1,4 +1,4 @@
-# Lab 1: SIEM Log Ingestion & Failed Login Detection (Wazuh + Sysmon)
+- [x] **Lab 1:** [SIEM & Log Analysis (Wazuh + Sysmon)](01-wazuh-siem-and-sysmon/README.md)
 
 ## Objective
 Verify active endpoint monitoring on `Win11-Client` (`192.168.71.131`), deploy Microsoft Sysmon for granular process/network telemetry, forward Sysmon events to `Wazuh-Server` (`192.168.71.129`), and detect simulated failed Windows logon attempts (Event ID `4625`).
